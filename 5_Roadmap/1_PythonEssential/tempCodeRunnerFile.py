@@ -1,5 +1,9 @@
-def add(a: int, b:int) -> int:
-    return a+b
+numbers = [10, 30, 50, 70, 60, 100, 20]
 
-addfun = add(4, 3)
-print(addfun)
+print(sorted(numbers))
+print(sorted(numbers, reverse=True))
+
+
+numbers.sort(reverse=True)
+print(numbers)
+

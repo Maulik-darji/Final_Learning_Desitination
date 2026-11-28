@@ -6,7 +6,6 @@ class Node:
         self.left = None
         self.right = None
 
-
 # Create the Binary Tree
 
 root = Node(10)
