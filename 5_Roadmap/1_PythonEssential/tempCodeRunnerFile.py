@@ -1,9 +1,4 @@
-numbers = [10, 30, 50, 70, 60, 100, 20]
+unique = list(dict.fromkeys(list1))
+# print(unique)
 
-print(sorted(numbers))
-print(sorted(numbers, reverse=True))
-
-
-numbers.sort(reverse=True)
-print(numbers)
-
+# print(list(dict.fromkeys(list1)))
